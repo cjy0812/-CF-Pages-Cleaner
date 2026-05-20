@@ -6,4 +6,5 @@
 
 ```bash
 pip install -r requirements.txt
-python clean.py
+python ./main.py
+```
